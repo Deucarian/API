@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.api",
-  "displayName": "Deucarian API",
+  "displayName": "KernKit API",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [
     "api-http-client"
