@@ -1,4 +1,4 @@
-# Deucarian API
+# KernKit API
 
 ## Asset selection and project defaults
 
@@ -16,7 +16,7 @@ components for scene callers.
 
 ## Overview
 
-Deucarian API is a reusable Unity/C# API client package built around `IApiClient`.
+KernKit API is a reusable Unity/C# API client package built around `IApiClient`.
 It wraps UnityWebRequest behind a small, testable client surface and supports
 developer-friendly code endpoints, designer-friendly ScriptableObject endpoints,
 structured error handling, authentication providers, cancellation, timeouts, and
@@ -31,9 +31,9 @@ Package ID: `com.deucarian.api`
 
 ## When To Use This
 
-Use this package when a Unity project needs reusable HTTP/API transport, request building, response parsing, JSON/text/byte/texture responses, explicit environment selection, named clients, ScriptableObject endpoint catalogs, authentication providers, cancellation-aware calls, and Deucarian Logging-backed API diagnostics.
+Use this package when a Unity project needs reusable HTTP/API transport, request building, response parsing, JSON/text/byte/texture responses, explicit environment selection, named clients, ScriptableObject endpoint catalogs, authentication providers, cancellation-aware calls, and KernKit Logging-backed API diagnostics.
 
-Do not use this package to own session lifecycle, object-loading source resolution, package installation, gameplay runtime behavior, or Unity object lifetime cleanup. Those capabilities belong to their owning Deucarian packages.
+Do not use this package to own session lifecycle, object-loading source resolution, package installation, gameplay runtime behavior, or Unity object lifetime cleanup. Those capabilities belong to their owning KernKits.
 
 ## Core Concepts
 
@@ -96,7 +96,7 @@ the Git ref in `manifest.json`.
 
 This package uses `com.deucarian.logging`.
 
-Deucarian API diagnostics use stable package categories: `Api`, `Api.Requests`, `Api.Authentication`, `Api.Certificates`, and `Api.Samples`. Configure Deucarian Logging filters by category and level to show request, authentication, certificate, or sample output independently. Entries also flow through the shared ring buffer for recent-diagnostic inspection and remain compatible with future telemetry sinks.
+KernKit API diagnostics use stable package categories: `Api`, `Api.Requests`, `Api.Authentication`, `Api.Certificates`, and `Api.Samples`. Configure KernKit Logging filters by category and level to show request, authentication, certificate, or sample output independently. Entries also flow through the shared ring buffer for recent-diagnostic inspection and remain compatible with future telemetry sinks.
 
 ## Package Layout
 
@@ -395,7 +395,7 @@ Requests and endpoints can choose:
 
 ## Integrations
 
-API does not depend on the other Deucarian runtime packages.
+API does not depend on the other KernKit runtime packages.
 
 Other packages or project code can integrate by implementing `IApiAuthProvider`. Session token support lives in the separate `com.deucarian.session.api-integration` package, not in API. No scripting define symbol is required for that integration.
 
@@ -1048,7 +1048,7 @@ deprecated, or removed. This includes:
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
